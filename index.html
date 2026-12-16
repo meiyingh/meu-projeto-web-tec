@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Guia comparativo de frameworks Front-End para iniciantes.">
+  <title>Front-End | Guia de Tecnologias</title>
+  <link rel="icon" type="image/png" href="logo aba.jpg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+  <a href="#inicio">
+    <img src="efg.png" alt="Logotipo do Guia de Tecnologias Front-End" class="logo-site">
+  </a>
+  <a href="#inicio">FRONT-END | GUIA</a>
+  <nav aria-label="Menu principal">
+    <a href="#conceito">Conceitos</a>
+    <a href="#tecnologias">Tecnologias</a>
+    <a href="#comparativo">Comparativo</a>
+    <a href="#carrossel">Carrossel</a>
+    <a href="#videos">Vídeos</a>
+    <a href="#escolha">Como escolher</a>
+  </nav>
+</header>
+
+<main>
+  <section id="inicio">
+    <h1>A escolha do Framework Front-End</h1>
+    <h2>Produtividade vs. Complexidade no mercado atual</h2>
+    <p>Um guia simples para entender as principais tecnologias utilizadas na criação de sites e aplicações web.</p>
+    <a href="#conceito">Começar a leitura</a>
+  </section>
+
+  <section id="conceito">
+    <h2>1. Entendendo o Front-End</h2>
+    <p>Front-End é a parte de um site que você consegue visualizar e utilizar: textos, imagens, botões, menus e formulários.</p>
+    <p>Imagine uma loja: o Front-End é a vitrine e o espaço onde o cliente circula.</p>
+    <h3>O que são bibliotecas e frameworks?</h3>
+    <p><strong>Biblioteca:</strong> funciona como uma caixa de ferramentas. O desenvolvedor escolhe quais ferramentas utilizar.</p>
+    <p><strong>Framework:</strong> funciona como uma estrutura de trabalho que oferece regras e caminhos para construir uma aplicação.</p>
+  </section>
+
+  <section id="tecnologias">
+    <h2>2. Principais tecnologias</h2>
+    <article>
+      <h3>React</h3>
+      <p>É uma biblioteca JavaScript criada para desenvolver interfaces interativas. Permite dividir um site em pequenos componentes reutilizáveis.</p>
+      <p><strong>Vantagem:</strong> grande comunidade e flexibilidade.</p>
+      <p><strong>Desafio:</strong> exige escolher ferramentas complementares em muitos projetos.</p>
+      <p><strong>Indicação:</strong> aplicações interativas e projetos de diferentes tamanhos.</p>
+    </article>
+    <article>
+      <h3>Angular</h3>
+      <p>É um framework que oferece uma estrutura completa para desenvolver aplicações web.</p>
+      <p><strong>Vantagem:</strong> organização e ferramentas integradas.</p>
+      <p><strong>Desafio:</strong> possui mais conceitos e regras para aprender inicialmente.</p>
+      <p><strong>Indicação:</strong> sistemas grandes e aplicações corporativas.</p>
+    </article>
+    <article>
+      <h3>Vue.js</h3>
+      <p>É um framework progressivo que permite começar com recursos simples e ampliar o projeto conforme a necessidade.</p>
+      <p><strong>Vantagem:</strong> aprendizado gradual e documentação acessível.</p>
+      <p><strong>Desafio:</strong> projetos maiores podem exigir ferramentas adicionais.</p>
+      <p><strong>Indicação:</strong> projetos pequenos, médios e interfaces interativas.</p>
+    </article>
+    <article>
+      <h3>Svelte</h3>
+      <p>É um framework que transforma os componentes em JavaScript otimizado durante a compilação.</p>
+      <p><strong>Vantagem:</strong> sintaxe direta e potencial para aplicações leves.</p>
+      <p><strong>Desafio:</strong> ecossistema e mercado de trabalho menores que os do React.</p>
+      <p><strong>Indicação:</strong> aplicações que buscam simplicidade e bom desempenho.</p>
+    </article>
+  </section>
+
+  <section id="comparativo">
+    <h2>3. Comparativo: Produtividade vs. Complexidade</h2>
+    <p>Panorama atual comparando a curva de aprendizado, a agilidade de entrega e o nível de estrutura exigido por cada tecnologia no mercado.</p>
+    
+    <div class="tabela-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Tecnologia</th>
+            <th>Produtividade / Agilidade</th>
+            <th>Complexidade / Curva</th>
+            <th>Perfil no Mercado</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>React</strong></td>
+            <td>Alta (ecossistema vasto)</td>
+            <td>Moderada (exige escolhas)</td>
+            <td>Versátil / Amplamente adotado</td>
+          </tr>
+          <tr>
+            <td><strong>Angular</strong></td>
+            <td>Média a Alta (após padronização)</td>
+            <td>Alta (muitas regras rígidas)</td>
+            <td>Corporativo / Grandes sistemas</td>
+          </tr>
+          <tr>
+            <td><strong>Vue.js</strong></td>
+            <td>Alta (rápido para iniciar)</td>
+            <td>Baixa a Moderada (gradual)</td>
+            <td>Versátil / Projetos ágeis</td>
+          </tr>
+          <tr>
+            <td><strong>Svelte</strong></td>
+            <td>Alta (código direto e limpo)</td>
+            <td>Baixa (sintaxe enxuta)</td>
+            <td>Leve / Alta performance</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="fontes-tabela">
+      <p><strong>Fontes e Dados de Mercado:</strong></p>
+      <ul>
+        <li><a href="https://survey.stackoverflow.co/" target="_blank" rel="noopener">Stack Overflow Developer Survey</a> — Indicadores de uso e popularidade de frameworks web.</li>
+        <li><a href="https://react.dev/" target="_blank" rel="noopener">Documentação Oficial do React</a> — Diretrizes de arquitetura e ecossistema.</li>
+        <li><a href="https://vuejs.org/" target="_blank" rel="noopener">Documentação Oficial do Vue.js</a> — Conceitos de progressividade e aprendizado.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="carrossel">
+    <h2>Conheça as tecnologias</h2>
+    <p>Explore visualmente as principais ferramentas do desenvolvimento Front-End.</p>
+
+    <div class="carrossel">
+      <button class="anterior" aria-label="Imagem anterior">❮</button>
+
+      <div class="slides" aria-live="polite">
+        <div class="slide ativo">
+          <img src="logo 1.jpg" alt="Logotipo do React">
+          <h3>React</h3>
+          <p>Biblioteca JavaScript para criação de interfaces interativas.</p>
+        </div>
+
+        <div class="slide">
+          <img src="logo 2.jpg" alt="Logotipo do Angular">
+          <h3>Angular</h3>
+          <p>Framework completo para aplicações web estruturadas.</p>
+        </div>
+
+        <div class="slide">
+          <img src="logo 3.jpg" alt="Logotipo do Vue.js">
+          <h3>Vue.js</h3>
+          <p>Framework progressivo para criação de interfaces.</p>
+        </div>
+
+        <div class="slide">
+          <img src="logo 4.jpg" alt="Logotipo do Svelte">
+          <h3>Svelte</h3>
+          <p>Framework que compila componentes em JavaScript otimizado.</p>
+        </div>
+      </div>
+
+      <button class="proximo" aria-label="Próxima imagem">❯</button>
+    </div>
+
+    <div class="indicadores" aria-label="Selecionar imagem">
+      <button class="ponto ativo" aria-label="Mostrar React"></button>
+      <button class="ponto" aria-label="Mostrar Angular"></button>
+      <button class="ponto" aria-label="Mostrar Vue.js"></button>
+      <button class="ponto" aria-label="Mostrar Svelte"></button>
+    </div>
+  </section>
+
+  <section id="escolha">
+    <h2>4. Como escolher a tecnologia?</h2>
+    <p>A melhor escolha depende dos objetivos, do tamanho do projeto, da equipe e dos recursos disponíveis.</p>
+    <ul>
+      <li><strong>React:</strong> quando flexibilidade e ecossistema são prioridades.</li>
+      <li><strong>Angular:</strong> quando é necessária uma estrutura mais completa e padronizada.</li>
+      <li><strong>Vue:</strong> quando se busca uma evolução gradual e uma estrutura acessível.</li>
+      <li><strong>Svelte:</strong> quando se busca uma abordagem mais direta e compilação otimizada.</li>
+    </ul>
+    <h3>Conclusão</h3>
+    <p>Não existe uma tecnologia perfeita para todos os projetos. A melhor escolha é aquela que equilibra produtividade, complexidade, manutenção e experiência do usuário.</p>
+  </section>
+
+  <section id="videos">
+    <h2>Aprenda com vídeos</h2>
+    <p>Explore conteúdos que ajudam a compreender o desenvolvimento Front-End.</p>
+
+    <div class="videos-container">
+      <article class="video-card">
+        <h3>Introdução ao Front-End</h3>
+        <div class="video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/RknvZFAh4VM"
+            title="Introdução ao Front-End"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <p>Conheça os conceitos fundamentais do desenvolvimento Front-End.</p>
+      </article>
+
+      <article class="video-card">
+        <h3>Conhecendo os Frameworks</h3>
+        <div class="video">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/WAi6ixIfdd4"
+            title="Conhecendo os Frameworks"
+            allowfullscreen
+            loading="lazy">
+          </iframe>
+        </div>
+        <p>Entenda as diferenças entre as principais tecnologias.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="fontes">
+    <h2>5. Fontes da pesquisa</h2>
+    <ul>
+      <li><a href="https://react.dev/learn" target="_blank" rel="noopener">Documentação oficial do React</a></li>
+      <li><a href="https://angular.dev/overview" target="_blank" rel="noopener">Documentação oficial do Angular</a></li>
+      <li><a href="https://vuejs.org/guide/introduction.html" target="_blank" rel="noopener">Documentação oficial do Vue.js</a></li>
+      <li><a href="https://svelte.dev/docs" target="_blank" rel="noopener">Documentação oficial do Svelte</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>Trabalho de Frameworks Front-End do curso técnico de desenvolvimento web — 2026</p>
+  <p>Feito por Amanda Araújo.</p>
+</footer>
+
+</body>
+</html>
